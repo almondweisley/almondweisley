@@ -148,7 +148,7 @@
           data-testid="lang-progress"
           x="70.91"
           y="0"
-          width="60.12"
+          width="60.11"
           height="8"
           fill="#3572A5"
         />
@@ -156,7 +156,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="131.03"
+          x="131.01999999999998"
           y="0"
           width="44.98"
           height="8"
@@ -166,7 +166,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="176.01"
+          x="175.99999999999997"
           y="0"
           width="37.03"
           height="8"
@@ -176,7 +176,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="213.04"
+          x="213.02999999999997"
           y="0"
           width="12.96"
           height="8"
@@ -186,7 +186,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="226"
+          x="225.98999999999998"
           y="0"
           width="10.72"
           height="8"
@@ -196,9 +196,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="236.72"
+          x="236.70999999999998"
           y="0"
-          width="19.55"
+          width="19.560000000000002"
           height="8"
           fill="#945db7"
         />
@@ -206,7 +206,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="246.27"
+          x="246.26999999999998"
           y="0"
           width="13.73"
           height="8"
@@ -219,14 +219,14 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 28.36%
+        HTML 28.37%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 24.05%
+        Python 24.04%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
