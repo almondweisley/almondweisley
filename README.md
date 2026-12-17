@@ -173,6 +173,8 @@ Full write-ups, stack notes, and repo links → [PROJECTS.md](./PROJECTS.md)
 
 ![Streak](./profile/streak.svg)
 
+![Streaks of 5+ days](./profile/streak-list.svg)
+
 ![Activity Graph](./profile/activity-graph.svg)
 
 <picture>
