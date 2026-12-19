@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="198" viewBox="0 0 495 198" role="img" aria-label="Contribution streaks of 5 days or more">
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="230" viewBox="0 0 495 230" role="img" aria-label="Contribution streaks of 5 days or more">
 <style>text{font-family:'Segoe UI',Ubuntu,sans-serif}.title{font-size:18px;font-weight:600;fill:#70a5fd}.days{font-size:14px;font-weight:700;fill:#70a5fd}.range{font-size:12px;fill:#38bdae}.count{font-size:11px;fill:#38bdae}</style>
-<rect width="495" height="198" rx="4.5" fill="#1a1b27"/>
+<rect width="495" height="230" rx="4.5" fill="#1a1b27"/>
 <text x="25" y="35" class="title">Streaks of 5+ Days</text>
 <text x="25" y="74" class="days">21 days</text><rect x="100" y="64" width="100" height="10" rx="5" fill="#bf91f3"/><text x="214" y="74" class="range">Oct 23 – Nov 12, 2026</text><text x="470" y="74" class="count" text-anchor="end">478 contributions</text>
 <text x="25" y="106" class="days">7 days</text><rect x="100" y="96" width="33" height="10" rx="5" fill="#bf91f3"/><text x="214" y="106" class="range">Jul 30 – Aug 5, 2026</text><text x="470" y="106" class="count" text-anchor="end">48 contributions</text>
 <text x="25" y="138" class="days">6 days</text><rect x="100" y="128" width="29" height="10" rx="5" fill="#bf91f3"/><text x="214" y="138" class="range">Mar 30 – Apr 4, 2026</text><text x="470" y="138" class="count" text-anchor="end">13 contributions</text>
-<text x="25" y="170" class="days">5 days</text><rect x="100" y="160" width="24" height="10" rx="5" fill="#bf91f3"/><text x="214" y="170" class="range">Aug 11 – Aug 15, 2026</text><text x="470" y="170" class="count" text-anchor="end">13 contributions</text>
+<text x="25" y="170" class="days">5 days</text><rect x="100" y="160" width="24" height="10" rx="5" fill="#bf91f3"/><text x="214" y="170" class="range">Dec 14 – Dec 18, 2026</text><text x="470" y="170" class="count" text-anchor="end">35 contributions</text>
+<text x="25" y="202" class="days">5 days</text><rect x="100" y="192" width="24" height="10" rx="5" fill="#bf91f3"/><text x="214" y="202" class="range">Aug 11 – Aug 15, 2026</text><text x="470" y="202" class="count" text-anchor="end">13 contributions</text>
 </svg>
